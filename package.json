@@ -13,6 +13,7 @@
   "dependencies": {
     "@infragistics/igniteui-react": "^19.11.1",
     "@infragistics/igniteui-react-grids": "^19.11.1",
+    "igniteui-i18n-resources": "^2.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
